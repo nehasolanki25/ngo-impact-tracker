@@ -1,0 +1,45 @@
+:root {
+  color: #28332e;
+  background: #f5f0e8;
+  --color-ivory: #f5f0e8;
+  --color-white: #ffffff;
+  --color-forest: #284b3f;
+  --color-sage: #a8b9a5;
+  --color-gold: #d5a477;
+  --color-charcoal: #28332e;
+  --color-muted: #777a72;
+  --color-border: #e8dfd3;
+  font-family:
+    Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-synthesis: none;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  font: inherit;
+}
+
+::selection {
+  background: #e7d4be;
+  color: #28332e;
+}
